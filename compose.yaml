@@ -2,7 +2,7 @@ name: mcp-memory
 
 services:
   mcp-memory:
-    image: docker.io/doobidoo/mcp-memory-service:13.3.0@sha256:f5f3512aca326733bb62958fb7e275d44777472a0e087850b73c1631705fa56f
+    image: docker.io/doobidoo/mcp-memory-service:13.4.0@sha256:9f0f4f31cd07df676db06f555ab34f7b0ecc28e5415c554b496975dba194d5a1
     container_name: mcp-memory
     restart: always
     env_file: core.env
@@ -14,7 +14,7 @@ services:
       - mcp-backups-core:/app/backups
 
   mcp-memory-ui:
-    image: docker.io/doobidoo/mcp-memory-service:13.3.0@sha256:f5f3512aca326733bb62958fb7e275d44777472a0e087850b73c1631705fa56f
+    image: docker.io/doobidoo/mcp-memory-service:13.4.0@sha256:9f0f4f31cd07df676db06f555ab34f7b0ecc28e5415c554b496975dba194d5a1
     container_name: mcp-memory-ui
     # Runs "memory server --http" (dashboard + REST API), as the old container did.
     entrypoint: ["memory"]
